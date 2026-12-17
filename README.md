@@ -77,6 +77,14 @@ I enjoy developing both frontend and backend systems, working with APIs, managin
 - GitHub: [@nirjalatripathi](https://github.com/nirjalatripathi)
 - LinkedIn: [Nirjala Tripathi](https://www.linkedin.com/in/nirjala-tripathi-65680b3a1/)
 
+  ---
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=nirjalatripathi&show_icons=true&hide_border=true)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=nirjalatripathi&layout=compact&hide_border=true&langs_count=6)
+
 ---
 
 *Building, learning, and turning ideas into reality.*
